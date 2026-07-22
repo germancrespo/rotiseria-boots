@@ -1,0 +1,6 @@
+{
+  "name": "Rotisería Bot",
+  "description": "Asistente virtual con IA y gestor de pedidos para rotiserías y comida para llevar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
